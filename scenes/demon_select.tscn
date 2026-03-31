@@ -1,0 +1,93 @@
+[gd_scene load_steps=3 format=3 uid="uid://cx7q3k5m8d4nt"]
+
+[ext_resource type="Script" path="res://scripts/scenes/demon_select.gd" id="1_demon_select"]
+
+[sub_resource type="Theme" id="Theme_demon_select"]
+default_font_size = 16
+
+[node name="DemonSelect" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_demon_select")
+script = ExtResource("1_demon_select")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.1, 0.05, 0.15, 1)
+
+[node name="Header" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 14
+anchor_right = 1.0
+anchor_bottom = 0.0
+offset_bottom = 60.0
+grow_horizontal = 2
+
+[node name="btn_back" type="Button" parent="Header"]
+custom_minimum_size = Vector2(100, 40)
+layout_mode = 2
+text = "← 返回"
+
+[node name="Label_Title" type="Label" parent="Header"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "选择魔神"
+horizontal_alignment = 1
+
+[node name="Content" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 70.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DemonCard" type="VBoxContainer" parent="Content"]
+custom_minimum_size = Vector2(400, 500)
+layout_mode = 2
+
+[node name="SpritePlaceholder" type="ColorRect" parent="Content/DemonCard"]
+custom_minimum_size = Vector2(300, 200)
+layout_mode = 2
+size_flags_vertical = 3
+color = Color(0.4, 0.2, 0.6, 1)
+
+[node name="Panel" type="Panel" parent="Content/DemonCard"]
+layout_mode = 2
+
+[node name="VBoxInfo" type="VBoxContainer" parent="Content/DemonCard/Panel"]
+layout_mode = 1
+theme_override_constants/separation = 10
+
+[node name="label_name" type="Label" parent="Content/DemonCard/Panel/VBoxInfo"]
+layout_mode = 2
+text = "深 渊 领 主"
+horizontal_alignment = 1
+
+[node name="label_type" type="Label" parent="Content/DemonCard/Panel/VBoxInfo"]
+layout_mode = 2
+text = "类型：万金油"
+horizontal_alignment = 1
+
+[node name="label_passive1" type="Label" parent="Content/DemonCard/Panel/VBoxInfo"]
+layout_mode = 2
+text = "被动1：全魔物伤害+10%"
+horizontal_alignment = 1
+
+[node name="label_passive2" type="Label" parent="Content/DemonCard/Panel/VBoxInfo"]
+layout_mode = 2
+text = "被动2：每30秒召唤1只额外魔物"
+horizontal_alignment = 1
+
+[node name="btn_select" type="Button" parent="Content/DemonCard"]
+custom_minimum_size = Vector2(200, 48)
+layout_mode = 2
+text = "选择此魔神"

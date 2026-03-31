@@ -1,0 +1,135 @@
+[gd_scene format=3 uid="uid://f0t6m8p1g7qw"]
+
+[ext_resource type="Script" path="res://scripts/scenes/upgrade_selection.gd" id="1_upgrade_selection"]
+
+[sub_resource type="Theme" id="Theme_upgrade_selection"]
+default_font_size = 18
+
+[node name="UpgradeSelection" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_upgrade_selection")
+script = ExtResource("1_upgrade_selection")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0, 0, 0, 0.8)
+
+[node name="Content" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -450.0
+offset_top = -200.0
+offset_right = 450.0
+offset_bottom = 200.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBox" type="VBoxContainer" parent="Content"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Label_Title" type="Label" parent="Content/VBox"]
+layout_mode = 2
+text = "升 级 选 择"
+horizontal_alignment = 1
+
+[node name="Label_Subtitle" type="Label" parent="Content/VBox"]
+layout_mode = 2
+text = "选择一项升级"
+horizontal_alignment = 1
+
+[node name="Spacer" type="Control" parent="Content/VBox"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+
+[node name="OptionGrid" type="HBoxContainer" parent="Content/VBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 30
+
+[node name="OptionA" type="VBoxContainer" parent="Content/VBox/OptionGrid"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 15
+
+[node name="btn_option_a" type="Button" parent="Content/VBox/OptionGrid/OptionA"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "选择"
+theme_override_font_size = 20
+
+[node name="Title" type="Label" parent="Content/VBox/OptionGrid/OptionA"]
+layout_mode = 2
+text = "召唤上限+10"
+horizontal_alignment = 1
+theme_override_font_size = 22
+
+[node name="Desc" type="Label" parent="Content/VBox/OptionGrid/OptionA"]
+layout_mode = 2
+text = "魔物上限 30→40"
+horizontal_alignment = 1
+theme_override_font_size = 18
+
+[node name="OptionB" type="VBoxContainer" parent="Content/VBox/OptionGrid"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 15
+
+[node name="btn_option_b" type="Button" parent="Content/VBox/OptionGrid/OptionB"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "选择"
+theme_override_font_size = 20
+
+[node name="Title" type="Label" parent="Content/VBox/OptionGrid/OptionB"]
+layout_mode = 2
+text = "全魔物血量+5%"
+horizontal_alignment = 1
+theme_override_font_size = 22
+
+[node name="Desc" type="Label" parent="Content/VBox/OptionGrid/OptionB"]
+layout_mode = 2
+text = "所有魔物血量+5%"
+horizontal_alignment = 1
+theme_override_font_size = 18
+
+[node name="OptionC" type="VBoxContainer" parent="Content/VBox/OptionGrid"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 15
+
+[node name="btn_option_c" type="Button" parent="Content/VBox/OptionGrid/OptionC"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "选择"
+theme_override_font_size = 20
+
+[node name="Title" type="Label" parent="Content/VBox/OptionGrid/OptionC"]
+layout_mode = 2
+text = "全魔物攻击+5%"
+horizontal_alignment = 1
+theme_override_font_size = 22
+
+[node name="Desc" type="Label" parent="Content/VBox/OptionGrid/OptionC"]
+layout_mode = 2
+text = "所有魔物攻击+5%"
+horizontal_alignment = 1
+theme_override_font_size = 18

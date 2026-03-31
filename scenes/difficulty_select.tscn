@@ -1,0 +1,92 @@
+[gd_scene load_steps=3 format=3 uid="uid://dy8r4k6n9e5ou"]
+
+[ext_resource type="Script" path="res://scripts/scenes/difficulty_select.gd" id="1_difficulty_select"]
+
+[sub_resource type="Theme" id="Theme_difficulty_select"]
+default_font_size = 16
+
+[node name="DifficultySelect" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_difficulty_select")
+script = ExtResource("1_difficulty_select")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.1, 0.05, 0.15, 1)
+
+[node name="Header" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 14
+anchor_right = 1.0
+anchor_bottom = 0.0
+offset_bottom = 60.0
+grow_horizontal = 2
+
+[node name="btn_back" type="Button" parent="Header"]
+custom_minimum_size = Vector2(100, 40)
+layout_mode = 2
+text = "← 返回"
+
+[node name="Label_Title" type="Label" parent="Header"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "选择难度"
+horizontal_alignment = 1
+
+[node name="Content" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -300.0
+offset_top = -150.0
+offset_right = 300.0
+offset_bottom = 150.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 30
+
+[node name="Label_Subtitle" type="Label" parent="Content"]
+layout_mode = 2
+text = "请选择挑战难度"
+horizontal_alignment = 1
+
+[node name="Control_spacer" type="Control" parent="Content"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+
+[node name="DifficultyGrid" type="HBoxContainer" parent="Content"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 30
+
+[node name="btn_easy" type="Button" parent="Content/DifficultyGrid"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "简单
+8000血量"
+
+[node name="btn_normal" type="Button" parent="Content/DifficultyGrid"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "普通
+10000血量"
+
+[node name="btn_hard" type="Button" parent="Content/DifficultyGrid"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "困难
+15000血量"

@@ -1,0 +1,84 @@
+[gd_scene load_steps=3 format=3 uid="uid://h2v8o0r3i9sy"]
+
+[ext_resource type="Script" path="res://scripts/scenes/result_screen.gd" id="1_result_screen"]
+
+[sub_resource type="Theme" id="Theme_result_screen"]
+default_font_size = 16
+
+[node name="ResultScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_result_screen")
+script = ExtResource("1_result_screen")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.05, 0.02, 0.1, 1)
+
+[node name="Content" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -200.0
+offset_top = -200.0
+offset_right = 200.0
+offset_bottom = 200.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 20
+
+[node name="Title" type="VBoxContainer" parent="Content"]
+layout_mode = 2
+
+[node name="label_title" type="Label" parent="Content/Title"]
+layout_mode = 2
+text = "胜 利！"
+horizontal_alignment = 1
+
+[node name="Control_spacer" type="Control" parent="Content"]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+
+[node name="Stats" type="VBoxContainer" parent="Content"]
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="label_kills" type="Label" parent="Content/Stats"]
+layout_mode = 2
+text = "击杀数：0"
+horizontal_alignment = 1
+
+[node name="label_time" type="Label" parent="Content/Stats"]
+layout_mode = 2
+text = "存活时间：00:00"
+horizontal_alignment = 1
+
+[node name="label_level" type="Label" parent="Content/Stats"]
+layout_mode = 2
+text = "最终等级：Lv.1"
+horizontal_alignment = 1
+
+[node name="label_remaining" type="Label" parent="Content/Stats"]
+layout_mode = 2
+text = "英雄剩余：0%"
+horizontal_alignment = 1
+visible = false
+
+[node name="Control_spacer2" type="Control" parent="Content"]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+
+[node name="btn_main_menu" type="Button" parent="Content"]
+custom_minimum_size = Vector2(200, 48)
+layout_mode = 2
+text = "返回主菜单"

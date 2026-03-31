@@ -1,0 +1,33 @@
+# Godot 4+ specific ignores
+.godot/
+*.import
+
+# Build outputs
+*.pck
+*.exe
+*.dll
+*.so
+*.dylib
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# IDE specific
+.vscode/
+*.swp
+*.swo
+*~
+
+# Unity/other engine artifacts
+Library/
+Temp/
+obj/
+Build/
+Logs/
+
+# Private files
+*.pem
+*.key
+credentials.json
+.env
